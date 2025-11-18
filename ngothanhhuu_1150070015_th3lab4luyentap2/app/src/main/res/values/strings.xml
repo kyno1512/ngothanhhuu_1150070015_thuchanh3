@@ -1,0 +1,60 @@
+<resources>
+    <string name="author">Điền họ và tên của bạn</string>
+    <string name="computer">Điền tên máy đang dùng</string>
+    <string name="textbox_hint">Nhập số tiền</string>
+    <string name="app_name">Chương trình đổi tiền</string>
+
+    <!-- Tên các loại tiền -->
+    <string name="usd_name">American Dollar</string>
+    <string name="eur_name">European Cash</string>
+    <string name="gbp_name">Greate Britain</string>
+    <string name="aud_name">Australia Dollar</string>
+    <string name="cad_name">Canadian Dollar</string>
+    <string name="zar_name">South Africa Rand</string>
+    <string name="nzd_name">New Zealand Dollar</string>
+    <string name="vnd_name">Việt Nam Đồng</string>
+    <string name="inr_name">Indian Rupe</string>
+    <string name="jpy_name">Yên Nhật</string>
+
+    <!-- Đơn vị viết tắt -->
+    <string name="usd_unit">USD</string>
+    <string name="eur_unit">EUR</string>
+    <string name="gbp_unit">GBP</string>
+    <string name="inr_unit">INR</string>
+    <string name="aud_unit">AUD</string>
+    <string name="cad_unit">CAD</string>
+    <string name="zar_unit">ZAR</string>
+    <string name="nzd_unit">NZD</string>
+    <string name="jpy_unit">JPY</string>
+    <string name="vnd_unit">VNĐ</string>
+
+    <!-- Length converter -->
+    <string name="length_app_name">Đổi đơn vị đo chiều dài</string>
+    <string name="length_hint">Nhập độ dài</string>
+    <string name="nautical_name">Hải lý</string>
+    <string name="mile_name">Dặm</string>
+    <string name="km_name">Kilometer</string>
+    <string name="ly_name">Lý</string>
+    <string name="meter_name">Met</string>
+    <string name="yard_name">Yard</string>
+    <string name="foot_name">Foot</string>
+    <string name="inch_name">Inch</string>
+    <string name="length_equivalent">Tương đương với</string>
+
+    <!-- Lab7 Custom Button -->
+    <string name="lab7_title">DrawableExample</string>
+    <string name="custom_button_title">Custom Button</string>
+    <string name="selectors_title">Selectors</string>
+    <string name="shapes_selectors_title">Shapes + Selectors</string>
+    <string name="colored_selector_label">Colored Selector</string>
+    <string name="colored_selector_disabled_label">Color Selector Disabled</string>
+    <string name="round_shape_label">Round Shape</string>
+    <string name="gradient_shape_label">Shape with Gradient</string>
+    <string name="selector_shape_label">Selector Shape</string>
+    <string name="made_by_footer">Made by Thai Duy Quy</string>
+
+    <!-- Legacy strings to satisfy menu/navigation -->
+    <string name="action_settings">Settings</string>
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+</resources>
